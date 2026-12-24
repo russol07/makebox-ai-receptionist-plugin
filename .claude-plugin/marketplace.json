@@ -1,0 +1,12 @@
+{
+  "name": "makebox-ai-receptionist",
+  "description": "AI Receptionist by MakeBox for Claude.",
+  "owner": { "name": "MakeBox AI", "email": "sales@makebox.ai" },
+  "plugins": [
+    {
+      "name": "ai-receptionist-by-makebox",
+      "source": "./",
+      "description": "Set up an AI receptionist that answers your calls, and work in your MakeBox CRM by chat."
+    }
+  ]
+}

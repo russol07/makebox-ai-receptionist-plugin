@@ -1,0 +1,15 @@
+{
+  "name": "ai-receptionist-by-makebox",
+  "displayName": "AI Receptionist by MakeBox",
+  "version": "0.1.0",
+  "description": "Set up an AI receptionist that answers your calls, see what callers wanted, and work in your MakeBox CRM by chat: contacts, messages, bookings, follow-ups and marketing. Changes are shown first and made after your approval. Needs a paid MakeBox account with a CRM location.",
+  "author": { "name": "MakeBox AI", "email": "sales@makebox.ai", "url": "https://makebox.ai" },
+  "homepage": "https://makebox.ai/ai-receptionist",
+  "repository": "https://github.com/russol07/makebox-ai-receptionist-plugin",
+  "license": "LicenseRef-MakeBox-Proprietary",
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://ai-crm.makebox.ai/account/ai-crm/privacy.html",
+  "termsOfServiceUrl": "https://ai-crm.makebox.ai/account/ai-crm/terms.html",
+  "supportUrl": "https://receptionist.makebox.ai/",
+  "keywords": ["AI receptionist", "voice AI", "phone answering", "CRM", "appointments", "calls", "small business", "MCP"]
+}

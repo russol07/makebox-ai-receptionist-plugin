@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="AI Receptionist by MakeBox">
+  <rect width="400" height="400" fill="#ffffff"/>
+  <path d="M200 48 L334 124 V276 L200 352 L66 276 V124 Z" fill="#262626" stroke="#262626" stroke-width="26" stroke-linejoin="round"/>
+  <g transform="translate(-10 4)"><path d="M134 132 C126 206 194 274 268 266 C277 265 282 258 281 249 L278 226 C277 219 272 214 265 213 L240 210 C234 209 229 211 225 215 L214 226 C198 217 183 202 174 186 L185 175 C189 171 191 166 190 160 L187 135 C186 128 181 123 174 122 L151 119 C142 118 135 123 134 132 Z" fill="#ffffff"/>
+  <path d="M224 146 A46 46 0 0 1 270 192" fill="none" stroke="#f07a2c" stroke-width="20" stroke-linecap="round"/><path d="M224 106 A86 86 0 0 1 310 192" fill="none" stroke="#f07a2c" stroke-width="20" stroke-linecap="round"/></g>
+</svg>

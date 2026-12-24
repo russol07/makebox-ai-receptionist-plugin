@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ai-receptionist": {
+      "type": "http",
+      "url": "https://receptionist.makebox.ai/claude/mcp"
+    }
+  }
+}
